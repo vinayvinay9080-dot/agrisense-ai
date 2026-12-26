@@ -1,0 +1,1 @@
+{"description":"AgriSense AI by Vinay — leaf health screening and smart farm tools with Android APK wrapper.","license":"MIT","name":"agrisense-ai","private":true,"scripts":{"build:apk":"bash scripts/build-apk.sh","start":"python3 -m http.server 5173","test":"node tests/agri-core.test.js"},"version":"1.0.0"}
